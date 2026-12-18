@@ -1,0 +1,18 @@
+{
+  "format": "bespokebits.settings/1",
+  "app": "influx",
+  "module": "views",
+  "settings": {
+    "views": [
+      {
+        "name": "Long reads",
+        "sources": [],
+        "filters": [{"pattern": "spoiler", "match": "keyword", "enabled": true}]
+      }
+    ],
+    "everyView": [],
+    "all": [],
+    "bookmarks": []
+  },
+  "secrets": []
+}
