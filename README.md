@@ -69,3 +69,5 @@ Foundation's JSON parsing rules. The validation closure must enforce module
 rules such as valid project IDs and filter limits. Convert the returned value
 to a preview and check the account and revision again when the user applies
 it. Reading a document never grants access or applies changes.
+
+If this is useful to you, you can [buy us a coffee](https://buymeacoffee.com/bespokebits).
